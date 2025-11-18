@@ -27,6 +27,15 @@ namespace System.Runtime.CompilerServices
     }
 }
 ```
-5. Add the following to your .csproj file
+5. Add the following items and properties to your .csproj file. Add as many `<Publicize />` items as you added `IgnoresAccessChecksTo` entries in step 3.
 ```xml
+<ItemGroup>
+  <Publicize Include="REPLACE WITH ASSEMBLY NAME" IncludeCompilerGeneratedMembers="false" />
+</ItemGroup>
+
+<PropertyGroup>
+  <PublicizerClearCacheOnClean>true</PublicizerClearCacheOnClean>
+  <PublicizerRuntimeStrategies>Unsafe</PublicizerRuntimeStrategies>
+</PropertyGroup>
+
 ```
