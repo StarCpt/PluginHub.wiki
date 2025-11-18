@@ -2,7 +2,7 @@ Plugins can use the Publicizer to expose private types and members in order to a
 
 **Enabling Publicizer in your project**
 1. Add the Krafs.Publicizer package to your project.
-2. Create the assembly info file if it doesn't already exist.
+2. Create an assembly info file if it doesn't already exist.
    - In Visual Studio, right click the project in Solution Explorer, navigate to Add > New Item, then select Assembly Information File.
 3. Add the following line to the assembly info file for every assembly you want to publicize. Currently Pulsar does not support publicizing only specific members.
 
