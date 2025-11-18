@@ -1,4 +1,4 @@
-Plugins can use the Publicizer to expose private types and members in order to avoid using reflection that results in slow and less readable code.
+Plugins can use the Publicizer to expose private types and members in order to avoid using reflection which results in slower and less readable code.
 
 **Enabling Publicizer in your project**
 1. Add the Krafs.Publicizer package to your project.
