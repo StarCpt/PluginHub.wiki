@@ -27,7 +27,7 @@ namespace System.Runtime.CompilerServices
     }
 }
 ```
-5. Add the following items and properties to your .csproj file. Add as many `<Publicize />` items as you added `IgnoresAccessChecksTo` entries in step 3.
+5. Add the following items and properties to your .csproj file. Add as many `<Publicize />` items as you added `IgnoresAccessChecksTo` entries in step 3. These are needed for Krafs.Publicizer to work properly, without them builds will fail and intellisense will not show publicized types.
 ```xml
 <ItemGroup>
   <Publicize Include="REPLACE WITH ASSEMBLY NAME" IncludeCompilerGeneratedMembers="false" />
