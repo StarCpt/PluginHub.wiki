@@ -1,0 +1,32 @@
+Plugins can use the Publicizer to expose private types and members in order to avoid using reflection that results in slow and less readable code.
+
+**Enabling Publicizer in your project**
+1. Add the Krafs.Publicizer package to your project.
+2. Create the assembly info file if it doesn't already exist.
+   - In Visual Studio, right click the project in Solution Explorer, navigate to Add > New Item, then select Assembly Information File.
+3. Add the following line to the assembly info file for every assembly you want to publicize. Currently Pulsar does not support publicizing only specific members.
+
+```cs
+[assembly: System.Runtime.CompilerServices.IgnoresAccessChecksTo("REPLACE WITH ASSEMBLY NAME")]
+```
+Example for Sandbox.Game.dll:
+```cs
+[assembly: System.Runtime.CompilerServices.IgnoresAccessChecksTo("Sandbox.Game")]
+```
+
+4. Add the following class to your project (note, changing the namespace will break it). File name doesn't matter.
+```cs
+namespace System.Runtime.CompilerServices
+{
+    [AttributeUsage(AttributeTargets.Assembly, AllowMultiple = true)]
+    internal sealed class IgnoresAccessChecksToAttribute : Attribute
+    {
+        internal IgnoresAccessChecksToAttribute(string assemblyName)
+        {
+        }
+    }
+}
+```
+5. Add the following to your .csproj file
+```xml
+```
