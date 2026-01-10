@@ -8,6 +8,6 @@ An incomplete list of things that will not work in client side mods:
 
 Mods can use the conditional symbol `PLUGIN_LOADER` to detect when the code is being compiled on the client side only. This symbol will not be present if the mod is already present in the world.
 
-#### Rules
+## Rules
 - Avoid adding features that might give an excessive advantage to players in multiplayer
 - No modifying the availability or visibility of DLC in game
